@@ -19,8 +19,7 @@ Then start it:
 ```bash
 npm start
 ```
-
-Open http://127.0.0.1:5173, select **Begin transmission**, then click
+select **Begin transmission**, then click
 **Settings** and fill in three fields:
 
 | Field | What it is |
